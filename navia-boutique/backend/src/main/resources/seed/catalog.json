@@ -1,0 +1,1918 @@
+{
+ "categories": [
+  {
+   "name": "Sarees",
+   "slug": "sarees",
+   "description": "Handwoven silks, breezy cottons and festive drapes.",
+   "displayOrder": 1,
+   "imageUrl": "/catalog/kanjivaram-silk-saree-maroon-gold.svg"
+  },
+  {
+   "name": "Kurtis & Kurta Sets",
+   "slug": "kurtis",
+   "description": "Everyday kurtis and coordinated kurta sets.",
+   "displayOrder": 2,
+   "imageUrl": "/catalog/teal-floral-a-line-kurti.svg"
+  },
+  {
+   "name": "Lehengas",
+   "slug": "lehengas",
+   "description": "Bridal and festive lehenga cholis with dupattas.",
+   "displayOrder": 3,
+   "imageUrl": "/catalog/bridal-lehenga-crimson-zardozi.svg"
+  },
+  {
+   "name": "Anarkali & Suits",
+   "slug": "anarkali-suits",
+   "description": "Flowing anarkalis and salwar suits.",
+   "displayOrder": 4,
+   "imageUrl": "/catalog/navy-floor-length-anarkali.svg"
+  },
+  {
+   "name": "Dresses",
+   "slug": "dresses",
+   "description": "Western dresses for brunch, work and evenings.",
+   "displayOrder": 5,
+   "imageUrl": "/catalog/rose-polka-fit-flare-dress.svg"
+  },
+  {
+   "name": "Tops & Blouses",
+   "slug": "tops",
+   "description": "Easy tops, shirts and peplum blouses.",
+   "displayOrder": 6,
+   "imageUrl": "/catalog/ivory-leaf-print-peplum-top.svg"
+  },
+  {
+   "name": "Bottoms",
+   "slug": "bottoms",
+   "description": "Palazzos, skirts and denim.",
+   "displayOrder": 7,
+   "imageUrl": "/catalog/beige-striped-palazzo.svg"
+  },
+  {
+   "name": "Dupattas & Stoles",
+   "slug": "dupattas",
+   "description": "Bandhani, phulkari and silk dupattas.",
+   "displayOrder": 8,
+   "imageUrl": "/catalog/bandhani-dupatta-orange-green.svg"
+  },
+  {
+   "name": "Handbags & Clutches",
+   "slug": "bags",
+   "description": "Potlis, clutches, totes and slings.",
+   "displayOrder": 9,
+   "imageUrl": "/catalog/embroidered-velvet-potli-plum.svg"
+  },
+  {
+   "name": "Jewellery",
+   "slug": "jewellery",
+   "description": "Jhumkas, necklaces, bangles and more.",
+   "displayOrder": 10,
+   "imageUrl": "/catalog/temple-gold-jhumkas-ruby.svg"
+  },
+  {
+   "name": "Footwear",
+   "slug": "footwear",
+   "description": "Juttis, kolhapuris and heels.",
+   "displayOrder": 11,
+   "imageUrl": "/catalog/embroidered-juttis-maroon-gold.svg"
+  }
+ ],
+ "products": [
+  {
+   "category": "footwear",
+   "name": "Black Kolhapuri Flats",
+   "slug": "black-kolhapuri-flats",
+   "sku": "NAV-FTW-006",
+   "description": "Black leather kolhapuris with gold stitching - pairs with jeans and kurtis alike.",
+   "price": 999,
+   "originalPrice": 1299,
+   "stockQuantity": 14,
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "color": "Black",
+   "fabric": "Genuine leather",
+   "tags": [
+    "kolhapuri",
+    "flats",
+    "black"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/black-kolhapuri-flats.svg",
+   "galleryUrls": [
+    "/catalog/black-kolhapuri-flats.svg",
+    "/catalog/black-kolhapuri-flats-detail.svg"
+   ]
+  },
+  {
+   "category": "footwear",
+   "name": "Gold Party Stilettos",
+   "slug": "gold-party-stilettos",
+   "sku": "NAV-FTW-005",
+   "description": "Metallic gold stilettos that complete any festive or party look.",
+   "price": 2199,
+   "originalPrice": 2799,
+   "stockQuantity": 1,
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "color": "Gold",
+   "fabric": "Metallic PU",
+   "tags": [
+    "heels",
+    "stilettos",
+    "party"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/gold-party-stilettos.svg",
+   "galleryUrls": [
+    "/catalog/gold-party-stilettos.svg",
+    "/catalog/gold-party-stilettos-detail.svg"
+   ]
+  },
+  {
+   "category": "footwear",
+   "name": "Nude Block Heels",
+   "slug": "nude-block-heels",
+   "sku": "NAV-FTW-004",
+   "description": "Nude faux-suede heels with an ankle strap - from office to dinner.",
+   "price": 1799,
+   "originalPrice": 2299,
+   "stockQuantity": 12,
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "color": "Nude",
+   "fabric": "Faux suede",
+   "tags": [
+    "heels",
+    "office",
+    "party"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/nude-block-heels.svg",
+   "galleryUrls": [
+    "/catalog/nude-block-heels.svg",
+    "/catalog/nude-block-heels-detail.svg"
+   ]
+  },
+  {
+   "category": "footwear",
+   "name": "Classic Kolhapuri Chappals",
+   "slug": "classic-kolhapuri-chappals",
+   "sku": "NAV-FTW-003",
+   "description": "Hand-stitched tan kolhapuris with a braided toe ring.",
+   "price": 899,
+   "originalPrice": 1199,
+   "stockQuantity": 26,
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "color": "Tan",
+   "fabric": "Genuine leather",
+   "tags": [
+    "kolhapuri",
+    "flats",
+    "daily"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/classic-kolhapuri-chappals.svg",
+   "galleryUrls": [
+    "/catalog/classic-kolhapuri-chappals.svg",
+    "/catalog/classic-kolhapuri-chappals-detail.svg"
+   ]
+  },
+  {
+   "category": "footwear",
+   "name": "Pastel Mirror Work Juttis",
+   "slug": "pastel-mirror-work-juttis",
+   "sku": "NAV-FTW-002",
+   "description": "Pastel pink juttis with tiny mirror details - comfortable for long ceremonies.",
+   "price": 1199,
+   "originalPrice": 1499,
+   "stockQuantity": 22,
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "color": "Pastel Pink",
+   "fabric": "Fabric with mirror work",
+   "tags": [
+    "jutti",
+    "pastel",
+    "wedding"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/pastel-mirror-work-juttis.svg",
+   "galleryUrls": [
+    "/catalog/pastel-mirror-work-juttis.svg",
+    "/catalog/pastel-mirror-work-juttis-detail.svg"
+   ]
+  },
+  {
+   "category": "footwear",
+   "name": "Embroidered Juttis - Maroon Gold",
+   "slug": "embroidered-juttis-maroon-gold",
+   "sku": "NAV-FTW-001",
+   "description": "Handcrafted Punjabi juttis with zari embroidery and cushioned insoles.",
+   "price": 1299,
+   "originalPrice": 1699,
+   "stockQuantity": 18,
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "color": "Maroon",
+   "fabric": "Leather with zari",
+   "tags": [
+    "jutti",
+    "mojari",
+    "festive"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/embroidered-juttis-maroon-gold.svg",
+   "galleryUrls": [
+    "/catalog/embroidered-juttis-maroon-gold.svg",
+    "/catalog/embroidered-juttis-maroon-gold-detail.svg"
+   ]
+  },
+  {
+   "category": "jewellery",
+   "name": "Green Glass Bangle Set",
+   "slug": "green-glass-bangle-set",
+   "sku": "NAV-JWL-007",
+   "description": "Traditional green glass bangles with gold accents. Restocking soon.",
+   "price": 499,
+   "originalPrice": 649,
+   "stockQuantity": 0,
+   "sizes": [
+    "2.4",
+    "2.6",
+    "2.8"
+   ],
+   "color": "Green",
+   "fabric": "Glass",
+   "tags": [
+    "bangles",
+    "glass",
+    "traditional"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/green-glass-bangle-set.svg",
+   "galleryUrls": [
+    "/catalog/green-glass-bangle-set.svg",
+    "/catalog/green-glass-bangle-set-detail.svg"
+   ]
+  },
+  {
+   "category": "jewellery",
+   "name": "Cocktail Statement Ring - Sapphire",
+   "slug": "cocktail-statement-ring-sapphire",
+   "sku": "NAV-JWL-006",
+   "description": "Adjustable cocktail ring with a deep sapphire-tone stone.",
+   "price": 899,
+   "originalPrice": 1199,
+   "stockQuantity": 20,
+   "sizes": [
+    "6",
+    "7",
+    "8"
+   ],
+   "color": "Blue",
+   "fabric": "Gold-plated, CZ",
+   "tags": [
+    "ring",
+    "cocktail",
+    "party"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/cocktail-statement-ring-sapphire.svg",
+   "galleryUrls": [
+    "/catalog/cocktail-statement-ring-sapphire.svg",
+    "/catalog/cocktail-statement-ring-sapphire-detail.svg"
+   ]
+  },
+  {
+   "category": "jewellery",
+   "name": "Oxidised Silver Jhumkas",
+   "slug": "oxidised-silver-jhumkas",
+   "sku": "NAV-JWL-005",
+   "description": "Lightweight oxidised jhumkas with turquoise stones - effortless with cottons.",
+   "price": 599,
+   "originalPrice": 799,
+   "stockQuantity": 3,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Silver",
+   "fabric": "Oxidised alloy",
+   "tags": [
+    "jhumka",
+    "oxidised",
+    "daily"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/oxidised-silver-jhumkas.svg",
+   "galleryUrls": [
+    "/catalog/oxidised-silver-jhumkas.svg",
+    "/catalog/oxidised-silver-jhumkas-detail.svg"
+   ]
+  },
+  {
+   "category": "jewellery",
+   "name": "Pearl Maang Tikka",
+   "slug": "pearl-maang-tikka",
+   "sku": "NAV-JWL-004",
+   "description": "Delicate maang tikka with a ruby centre stone and pearl fringes.",
+   "price": 799,
+   "originalPrice": 999,
+   "stockQuantity": 15,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Gold",
+   "fabric": "Gold-plated, pearls",
+   "tags": [
+    "maang-tikka",
+    "bridal",
+    "pearl"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/pearl-maang-tikka.svg",
+   "galleryUrls": [
+    "/catalog/pearl-maang-tikka.svg",
+    "/catalog/pearl-maang-tikka-detail.svg"
+   ]
+  },
+  {
+   "category": "jewellery",
+   "name": "Silk Thread Bangle Set - Pink Gold",
+   "slug": "silk-thread-bangle-set-pink-gold",
+   "sku": "NAV-JWL-003",
+   "description": "A set of six silk-thread bangles in pink and gold, sized for everyday wear.",
+   "price": 699,
+   "originalPrice": 899,
+   "stockQuantity": 40,
+   "sizes": [
+    "2.4",
+    "2.6",
+    "2.8"
+   ],
+   "color": "Pink",
+   "fabric": "Silk thread",
+   "tags": [
+    "bangles",
+    "festive",
+    "set"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/silk-thread-bangle-set-pink-gold.svg",
+   "galleryUrls": [
+    "/catalog/silk-thread-bangle-set-pink-gold.svg",
+    "/catalog/silk-thread-bangle-set-pink-gold-detail.svg"
+   ]
+  },
+  {
+   "category": "jewellery",
+   "name": "Kundan Emerald Necklace Set",
+   "slug": "kundan-emerald-necklace-set",
+   "sku": "NAV-JWL-002",
+   "description": "Kundan necklace with emerald drops and matching earrings, on a velvet box.",
+   "price": 3499,
+   "originalPrice": 4499,
+   "stockQuantity": 10,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Emerald",
+   "fabric": "Kundan, gold-plated",
+   "tags": [
+    "necklace",
+    "kundan",
+    "bridal"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/kundan-emerald-necklace-set.svg",
+   "galleryUrls": [
+    "/catalog/kundan-emerald-necklace-set.svg",
+    "/catalog/kundan-emerald-necklace-set-detail.svg"
+   ]
+  },
+  {
+   "category": "jewellery",
+   "name": "Temple Gold Jhumkas - Ruby",
+   "slug": "temple-gold-jhumkas-ruby",
+   "sku": "NAV-JWL-001",
+   "description": "Temple-style gold-plated jhumkas with ruby-red stones and pearl drops.",
+   "price": 1299,
+   "originalPrice": 1699,
+   "stockQuantity": 25,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Gold",
+   "fabric": "Gold-plated brass",
+   "tags": [
+    "jhumka",
+    "earrings",
+    "temple"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/temple-gold-jhumkas-ruby.svg",
+   "galleryUrls": [
+    "/catalog/temple-gold-jhumkas-ruby.svg",
+    "/catalog/temple-gold-jhumkas-ruby-detail.svg"
+   ]
+  },
+  {
+   "category": "bags",
+   "name": "Emerald Brocade Clutch",
+   "slug": "emerald-brocade-clutch",
+   "sku": "NAV-BAG-005",
+   "description": "Emerald brocade clutch with a gold clasp - made for festive evenings.",
+   "price": 1199,
+   "originalPrice": 1499,
+   "stockQuantity": 18,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Emerald",
+   "fabric": "Brocade",
+   "tags": [
+    "clutch",
+    "festive",
+    "brocade"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/emerald-brocade-clutch.svg",
+   "galleryUrls": [
+    "/catalog/emerald-brocade-clutch.svg",
+    "/catalog/emerald-brocade-clutch-detail.svg"
+   ]
+  },
+  {
+   "category": "bags",
+   "name": "Maroon Quilted Sling Bag",
+   "slug": "maroon-quilted-sling-bag",
+   "sku": "NAV-BAG-004",
+   "description": "Compact maroon sling with quilted stitching and an adjustable strap.",
+   "price": 1299,
+   "originalPrice": 1699,
+   "stockQuantity": 4,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Maroon",
+   "fabric": "Vegan leather",
+   "tags": [
+    "sling",
+    "casual",
+    "quilted"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/maroon-quilted-sling-bag.svg",
+   "galleryUrls": [
+    "/catalog/maroon-quilted-sling-bag.svg",
+    "/catalog/maroon-quilted-sling-bag-detail.svg"
+   ]
+  },
+  {
+   "category": "bags",
+   "name": "Tan Everyday Tote",
+   "slug": "tan-everyday-tote",
+   "sku": "NAV-BAG-003",
+   "description": "Roomy tan tote in vegan leather with gold hardware - fits a laptop.",
+   "price": 1999,
+   "originalPrice": 2599,
+   "stockQuantity": 15,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Tan",
+   "fabric": "Vegan leather",
+   "tags": [
+    "tote",
+    "work",
+    "everyday"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/tan-everyday-tote.svg",
+   "galleryUrls": [
+    "/catalog/tan-everyday-tote.svg",
+    "/catalog/tan-everyday-tote-detail.svg"
+   ]
+  },
+  {
+   "category": "bags",
+   "name": "Pearl Envelope Clutch - Ivory",
+   "slug": "pearl-envelope-clutch-ivory",
+   "sku": "NAV-BAG-002",
+   "description": "Ivory satin envelope clutch with pearl embellishment and detachable chain.",
+   "price": 1499,
+   "originalPrice": 1899,
+   "stockQuantity": 12,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Ivory",
+   "fabric": "Satin with pearls",
+   "tags": [
+    "clutch",
+    "party",
+    "pearl"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/pearl-envelope-clutch-ivory.svg",
+   "galleryUrls": [
+    "/catalog/pearl-envelope-clutch-ivory.svg",
+    "/catalog/pearl-envelope-clutch-ivory-detail.svg"
+   ]
+  },
+  {
+   "category": "bags",
+   "name": "Embroidered Velvet Potli - Plum",
+   "slug": "embroidered-velvet-potli-plum",
+   "sku": "NAV-BAG-001",
+   "description": "Plum velvet potli with zari embroidery, drawstring and beaded tassels.",
+   "price": 899,
+   "originalPrice": 1199,
+   "stockQuantity": 20,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Plum",
+   "fabric": "Velvet",
+   "tags": [
+    "potli",
+    "wedding",
+    "embroidered"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/embroidered-velvet-potli-plum.svg",
+   "galleryUrls": [
+    "/catalog/embroidered-velvet-potli-plum.svg",
+    "/catalog/embroidered-velvet-potli-plum-detail.svg"
+   ]
+  },
+  {
+   "category": "dupattas",
+   "name": "Banarasi Silk Dupatta - Gold",
+   "slug": "banarasi-silk-dupatta-gold",
+   "sku": "NAV-DUP-004",
+   "description": "A luxurious gold Banarasi dupatta with woven butas - lifts any plain suit.",
+   "price": 2299,
+   "originalPrice": 2899,
+   "stockQuantity": 8,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Gold",
+   "fabric": "Banarasi silk",
+   "tags": [
+    "banarasi",
+    "silk",
+    "wedding"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/banarasi-silk-dupatta-gold.svg",
+   "galleryUrls": [
+    "/catalog/banarasi-silk-dupatta-gold.svg",
+    "/catalog/banarasi-silk-dupatta-gold-detail.svg"
+   ]
+  },
+  {
+   "category": "dupattas",
+   "name": "Organza Floral Stole - Powder Blue",
+   "slug": "organza-floral-stole-powder-blue",
+   "sku": "NAV-DUP-003",
+   "description": "Sheer powder blue organza stole with printed blush roses.",
+   "price": 799,
+   "originalPrice": 999,
+   "stockQuantity": 30,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Powder Blue",
+   "fabric": "Organza",
+   "tags": [
+    "organza",
+    "stole",
+    "pastel"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/organza-floral-stole-powder-blue.svg",
+   "galleryUrls": [
+    "/catalog/organza-floral-stole-powder-blue.svg",
+    "/catalog/organza-floral-stole-powder-blue-detail.svg"
+   ]
+  },
+  {
+   "category": "dupattas",
+   "name": "Phulkari Dupatta - Magenta",
+   "slug": "phulkari-dupatta-magenta",
+   "sku": "NAV-DUP-002",
+   "description": "Punjabi phulkari embroidery in golden thread on a magenta base.",
+   "price": 1499,
+   "originalPrice": 1899,
+   "stockQuantity": 14,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Magenta",
+   "fabric": "Cotton with phulkari",
+   "tags": [
+    "phulkari",
+    "punjabi",
+    "embroidered"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/phulkari-dupatta-magenta.svg",
+   "galleryUrls": [
+    "/catalog/phulkari-dupatta-magenta.svg",
+    "/catalog/phulkari-dupatta-magenta-detail.svg"
+   ]
+  },
+  {
+   "category": "dupattas",
+   "name": "Bandhani Dupatta - Orange Green",
+   "slug": "bandhani-dupatta-orange-green",
+   "sku": "NAV-DUP-001",
+   "description": "Hand-tied bandhani dupatta in sunset orange with a green border and tassels.",
+   "price": 999,
+   "originalPrice": 1299,
+   "stockQuantity": 25,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Orange",
+   "fabric": "Art silk",
+   "tags": [
+    "bandhani",
+    "festive",
+    "dupatta"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/bandhani-dupatta-orange-green.svg",
+   "galleryUrls": [
+    "/catalog/bandhani-dupatta-orange-green.svg",
+    "/catalog/bandhani-dupatta-orange-green-detail.svg"
+   ]
+  },
+  {
+   "category": "bottoms",
+   "name": "Ivory Gota Sharara",
+   "slug": "ivory-gota-sharara",
+   "sku": "NAV-BTM-005",
+   "description": "Ivory georgette sharara pants with gota lace - pair with any festive kurti.",
+   "price": 1999,
+   "originalPrice": 2499,
+   "stockQuantity": 11,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Ivory",
+   "fabric": "Georgette",
+   "tags": [
+    "sharara",
+    "festive",
+    "gota"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/ivory-gota-sharara.svg",
+   "galleryUrls": [
+    "/catalog/ivory-gota-sharara.svg",
+    "/catalog/ivory-gota-sharara-detail.svg"
+   ]
+  },
+  {
+   "category": "bottoms",
+   "name": "Maroon Flared Midi Skirt",
+   "slug": "maroon-flared-midi-skirt",
+   "sku": "NAV-BTM-004",
+   "description": "A swishy maroon midi skirt with a gold printed hem band.",
+   "price": 1299,
+   "originalPrice": 1599,
+   "stockQuantity": 16,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Maroon",
+   "fabric": "Crepe",
+   "tags": [
+    "skirt",
+    "flared",
+    "party"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/maroon-flared-midi-skirt.svg",
+   "galleryUrls": [
+    "/catalog/maroon-flared-midi-skirt.svg",
+    "/catalog/maroon-flared-midi-skirt-detail.svg"
+   ]
+  },
+  {
+   "category": "bottoms",
+   "name": "Black Skinny Jeans",
+   "slug": "black-skinny-jeans",
+   "sku": "NAV-BTM-003",
+   "description": "High-rise black skinny jeans that hold their shape all day.",
+   "price": 1799,
+   "originalPrice": 2299,
+   "stockQuantity": 2,
+   "sizes": [
+    "26",
+    "28",
+    "30",
+    "32",
+    "34"
+   ],
+   "color": "Black",
+   "fabric": "Stretch denim",
+   "tags": [
+    "denim",
+    "jeans",
+    "black"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/black-skinny-jeans.svg",
+   "galleryUrls": [
+    "/catalog/black-skinny-jeans.svg",
+    "/catalog/black-skinny-jeans-detail.svg"
+   ]
+  },
+  {
+   "category": "bottoms",
+   "name": "Classic Blue Straight Jeans",
+   "slug": "classic-blue-straight-jeans",
+   "sku": "NAV-BTM-002",
+   "description": "Mid-rise straight-leg jeans in stretch denim with contrast stitching.",
+   "price": 1699,
+   "originalPrice": 2199,
+   "stockQuantity": 24,
+   "sizes": [
+    "26",
+    "28",
+    "30",
+    "32",
+    "34"
+   ],
+   "color": "Mid Blue",
+   "fabric": "Stretch denim",
+   "tags": [
+    "denim",
+    "jeans",
+    "casual"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/classic-blue-straight-jeans.svg",
+   "galleryUrls": [
+    "/catalog/classic-blue-straight-jeans.svg",
+    "/catalog/classic-blue-straight-jeans-detail.svg"
+   ]
+  },
+  {
+   "category": "bottoms",
+   "name": "Beige Striped Palazzo",
+   "slug": "beige-striped-palazzo",
+   "sku": "NAV-BTM-001",
+   "description": "Wide-leg palazzo in beige with tan stripes and an elasticated waist.",
+   "price": 899,
+   "originalPrice": 1199,
+   "stockQuantity": 30,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Beige",
+   "fabric": "Rayon",
+   "tags": [
+    "palazzo",
+    "comfort",
+    "daily"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/beige-striped-palazzo.svg",
+   "galleryUrls": [
+    "/catalog/beige-striped-palazzo.svg",
+    "/catalog/beige-striped-palazzo-detail.svg"
+   ]
+  },
+  {
+   "category": "tops",
+   "name": "Kalamkari Short Kurti Top",
+   "slug": "kalamkari-short-kurti-top",
+   "sku": "NAV-TOP-006",
+   "description": "Rust kalamkari-inspired print top that works with jeans or palazzos.",
+   "price": 949,
+   "originalPrice": 1199,
+   "stockQuantity": 26,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Rust",
+   "fabric": "Cotton",
+   "tags": [
+    "kalamkari",
+    "indo-western",
+    "daily"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/kalamkari-short-kurti-top.svg",
+   "galleryUrls": [
+    "/catalog/kalamkari-short-kurti-top.svg",
+    "/catalog/kalamkari-short-kurti-top-detail.svg"
+   ]
+  },
+  {
+   "category": "tops",
+   "name": "Lilac Floral Puff Sleeve Top",
+   "slug": "lilac-floral-puff-sleeve-top",
+   "sku": "NAV-TOP-005",
+   "description": "Lilac rayon top with tiny florals and dramatic puff sleeves.",
+   "price": 899,
+   "originalPrice": 1199,
+   "stockQuantity": 5,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "color": "Lilac",
+   "fabric": "Rayon",
+   "tags": [
+    "floral",
+    "casual",
+    "pastel"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/lilac-floral-puff-sleeve-top.svg",
+   "galleryUrls": [
+    "/catalog/lilac-floral-puff-sleeve-top.svg",
+    "/catalog/lilac-floral-puff-sleeve-top-detail.svg"
+   ]
+  },
+  {
+   "category": "tops",
+   "name": "Navy Striped Shirt",
+   "slug": "navy-striped-shirt",
+   "sku": "NAV-TOP-004",
+   "description": "Relaxed-fit navy and white striped cotton shirt.",
+   "price": 1149,
+   "originalPrice": 1449,
+   "stockQuantity": 18,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Navy",
+   "fabric": "Cotton",
+   "tags": [
+    "shirt",
+    "stripes",
+    "casual"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/navy-striped-shirt.svg",
+   "galleryUrls": [
+    "/catalog/navy-striped-shirt.svg",
+    "/catalog/navy-striped-shirt-detail.svg"
+   ]
+  },
+  {
+   "category": "tops",
+   "name": "White Classic Button-Down Shirt",
+   "slug": "white-classic-button-down-shirt",
+   "sku": "NAV-TOP-003",
+   "description": "A crisp white poplin shirt - the wardrobe staple you will reach for every week.",
+   "price": 1099,
+   "originalPrice": 1399,
+   "stockQuantity": 35,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "White",
+   "fabric": "Cotton poplin",
+   "tags": [
+    "shirt",
+    "office",
+    "classic"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/white-classic-button-down-shirt.svg",
+   "galleryUrls": [
+    "/catalog/white-classic-button-down-shirt.svg",
+    "/catalog/white-classic-button-down-shirt-detail.svg"
+   ]
+  },
+  {
+   "category": "tops",
+   "name": "Coral Ruffle Blouse",
+   "slug": "coral-ruffle-blouse",
+   "sku": "NAV-TOP-002",
+   "description": "Coral georgette blouse with ruffled puff sleeves and a fitted peplum.",
+   "price": 1199,
+   "originalPrice": 1499,
+   "stockQuantity": 22,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Coral",
+   "fabric": "Georgette",
+   "tags": [
+    "blouse",
+    "party",
+    "ruffle"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/coral-ruffle-blouse.svg",
+   "galleryUrls": [
+    "/catalog/coral-ruffle-blouse.svg",
+    "/catalog/coral-ruffle-blouse-detail.svg"
+   ]
+  },
+  {
+   "category": "tops",
+   "name": "Ivory Leaf Print Peplum Top",
+   "slug": "ivory-leaf-print-peplum-top",
+   "sku": "NAV-TOP-001",
+   "description": "An ivory peplum top with a soft leaf print and puff sleeves.",
+   "price": 999,
+   "originalPrice": 1299,
+   "stockQuantity": 30,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Ivory",
+   "fabric": "Cotton",
+   "tags": [
+    "peplum",
+    "office",
+    "print"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/ivory-leaf-print-peplum-top.svg",
+   "galleryUrls": [
+    "/catalog/ivory-leaf-print-peplum-top.svg",
+    "/catalog/ivory-leaf-print-peplum-top-detail.svg"
+   ]
+  },
+  {
+   "category": "dresses",
+   "name": "Wine Satin Evening Maxi",
+   "slug": "wine-satin-evening-maxi",
+   "sku": "NAV-DRS-006",
+   "description": "Fluid wine satin maxi that catches the light - made for cocktail evenings.",
+   "price": 3499,
+   "originalPrice": 4499,
+   "stockQuantity": 9,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Wine",
+   "fabric": "Satin",
+   "tags": [
+    "evening",
+    "satin",
+    "party"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/wine-satin-evening-maxi.svg",
+   "galleryUrls": [
+    "/catalog/wine-satin-evening-maxi.svg",
+    "/catalog/wine-satin-evening-maxi-detail.svg"
+   ]
+  },
+  {
+   "category": "dresses",
+   "name": "Mustard Gingham Sundress",
+   "slug": "mustard-gingham-sundress",
+   "sku": "NAV-DRS-005",
+   "description": "A cheerful mustard gingham sundress with a flared skirt.",
+   "price": 1599,
+   "originalPrice": 1999,
+   "stockQuantity": 4,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "color": "Mustard",
+   "fabric": "Cotton",
+   "tags": [
+    "summer",
+    "gingham",
+    "casual"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/mustard-gingham-sundress.svg",
+   "galleryUrls": [
+    "/catalog/mustard-gingham-sundress.svg",
+    "/catalog/mustard-gingham-sundress-detail.svg"
+   ]
+  },
+  {
+   "category": "dresses",
+   "name": "Sky Blue Striped Shirt Dress",
+   "slug": "sky-blue-striped-shirt-dress",
+   "sku": "NAV-DRS-004",
+   "description": "Crisp cotton shirt dress in sky-blue stripes with a self-tie belt.",
+   "price": 1799,
+   "originalPrice": 2199,
+   "stockQuantity": 25,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Sky Blue",
+   "fabric": "Cotton",
+   "tags": [
+    "office",
+    "stripes",
+    "casual"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/sky-blue-striped-shirt-dress.svg",
+   "galleryUrls": [
+    "/catalog/sky-blue-striped-shirt-dress.svg",
+    "/catalog/sky-blue-striped-shirt-dress-detail.svg"
+   ]
+  },
+  {
+   "category": "dresses",
+   "name": "Classic Little Black Dress",
+   "slug": "classic-little-black-dress",
+   "sku": "NAV-DRS-003",
+   "description": "The essential little black dress with a structured bodice and gold belt.",
+   "price": 2299,
+   "originalPrice": 2999,
+   "stockQuantity": 12,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "color": "Black",
+   "fabric": "Scuba knit",
+   "tags": [
+    "party",
+    "evening",
+    "classic"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/classic-little-black-dress.svg",
+   "galleryUrls": [
+    "/catalog/classic-little-black-dress.svg",
+    "/catalog/classic-little-black-dress-detail.svg"
+   ]
+  },
+  {
+   "category": "dresses",
+   "name": "Olive Floral Maxi Dress",
+   "slug": "olive-floral-maxi-dress",
+   "sku": "NAV-DRS-002",
+   "description": "Flowy olive maxi with puff sleeves and soft blush flowers - ideal for vacations.",
+   "price": 2499,
+   "originalPrice": 3199,
+   "stockQuantity": 15,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Olive",
+   "fabric": "Viscose",
+   "tags": [
+    "maxi",
+    "floral",
+    "vacation"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/olive-floral-maxi-dress.svg",
+   "galleryUrls": [
+    "/catalog/olive-floral-maxi-dress.svg",
+    "/catalog/olive-floral-maxi-dress-detail.svg"
+   ]
+  },
+  {
+   "category": "dresses",
+   "name": "Rose Polka Fit & Flare Dress",
+   "slug": "rose-polka-fit-flare-dress",
+   "sku": "NAV-DRS-001",
+   "description": "A rose crepe fit-and-flare dress with polka dots, cap sleeves and a tie-bow belt.",
+   "price": 1999,
+   "originalPrice": 2599,
+   "stockQuantity": 20,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Rose",
+   "fabric": "Crepe",
+   "tags": [
+    "western",
+    "brunch",
+    "polka"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/rose-polka-fit-flare-dress.svg",
+   "galleryUrls": [
+    "/catalog/rose-polka-fit-flare-dress.svg",
+    "/catalog/rose-polka-fit-flare-dress-detail.svg"
+   ]
+  },
+  {
+   "category": "anarkali-suits",
+   "name": "Maroon Velvet Anarkali",
+   "slug": "maroon-velvet-anarkali",
+   "sku": "NAV-ANK-006",
+   "description": "Plush maroon velvet anarkali with zari yoke - a winter wedding favourite.",
+   "price": 6799,
+   "originalPrice": 8499,
+   "stockQuantity": 2,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Maroon",
+   "fabric": "Velvet",
+   "tags": [
+    "velvet",
+    "winter",
+    "festive"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/maroon-velvet-anarkali.svg",
+   "galleryUrls": [
+    "/catalog/maroon-velvet-anarkali.svg",
+    "/catalog/maroon-velvet-anarkali-detail.svg"
+   ]
+  },
+  {
+   "category": "anarkali-suits",
+   "name": "Peach Cotton Salwar Suit",
+   "slug": "peach-cotton-salwar-suit",
+   "sku": "NAV-ANK-005",
+   "description": "Peach cotton suit with straight kurta, salwar and printed mulmul dupatta.",
+   "price": 2199,
+   "originalPrice": 2799,
+   "stockQuantity": 24,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Peach",
+   "fabric": "Cotton",
+   "tags": [
+    "salwar-suit",
+    "cotton",
+    "daily"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/peach-cotton-salwar-suit.svg",
+   "galleryUrls": [
+    "/catalog/peach-cotton-salwar-suit.svg",
+    "/catalog/peach-cotton-salwar-suit-detail.svg"
+   ]
+  },
+  {
+   "category": "anarkali-suits",
+   "name": "Black Gota Patti Anarkali",
+   "slug": "black-gota-patti-anarkali",
+   "sku": "NAV-ANK-004",
+   "description": "Statement black anarkali with gota patti borders and a sheer dupatta.",
+   "price": 5499,
+   "originalPrice": 6999,
+   "stockQuantity": 7,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Black",
+   "fabric": "Georgette with gota",
+   "tags": [
+    "anarkali",
+    "party",
+    "black"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/black-gota-patti-anarkali.svg",
+   "galleryUrls": [
+    "/catalog/black-gota-patti-anarkali.svg",
+    "/catalog/black-gota-patti-anarkali-detail.svg"
+   ]
+  },
+  {
+   "category": "anarkali-suits",
+   "name": "Sage Green Printed Anarkali",
+   "slug": "sage-green-printed-anarkali",
+   "sku": "NAV-ANK-003",
+   "description": "Lightweight sage green anarkali with all-over leaf print. Comfortable for long days.",
+   "price": 2999,
+   "originalPrice": 3699,
+   "stockQuantity": 18,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Sage Green",
+   "fabric": "Rayon",
+   "tags": [
+    "anarkali",
+    "printed",
+    "daily"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/sage-green-printed-anarkali.svg",
+   "galleryUrls": [
+    "/catalog/sage-green-printed-anarkali.svg",
+    "/catalog/sage-green-printed-anarkali-detail.svg"
+   ]
+  },
+  {
+   "category": "anarkali-suits",
+   "name": "Rani Pink Anarkali Suit",
+   "slug": "rani-pink-anarkali-suit",
+   "sku": "NAV-ANK-002",
+   "description": "Rani pink chanderi anarkali set with churidar and organza dupatta.",
+   "price": 4299,
+   "originalPrice": 5499,
+   "stockQuantity": 14,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Rani Pink",
+   "fabric": "Chanderi silk",
+   "tags": [
+    "anarkali",
+    "festive",
+    "pink"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/rani-pink-anarkali-suit.svg",
+   "galleryUrls": [
+    "/catalog/rani-pink-anarkali-suit.svg",
+    "/catalog/rani-pink-anarkali-suit-detail.svg"
+   ]
+  },
+  {
+   "category": "anarkali-suits",
+   "name": "Navy Floor-Length Anarkali",
+   "slug": "navy-floor-length-anarkali",
+   "sku": "NAV-ANK-001",
+   "description": "Floor-length navy anarkali with gold buti work, fitted bodice and 40 flowing kalis.",
+   "price": 4999,
+   "originalPrice": 6299,
+   "stockQuantity": 10,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Navy",
+   "fabric": "Georgette",
+   "tags": [
+    "anarkali",
+    "festive",
+    "floor-length"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/navy-floor-length-anarkali.svg",
+   "galleryUrls": [
+    "/catalog/navy-floor-length-anarkali.svg",
+    "/catalog/navy-floor-length-anarkali-detail.svg"
+   ]
+  },
+  {
+   "category": "lehengas",
+   "name": "Ivory Gold Reception Lehenga",
+   "slug": "ivory-gold-reception-lehenga",
+   "sku": "NAV-LEH-005",
+   "description": "An ivory organza lehenga with fine gold zari stripes and a structured blouse. Currently sold out.",
+   "price": 22999,
+   "originalPrice": 27999,
+   "stockQuantity": 0,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Ivory",
+   "fabric": "Organza",
+   "tags": [
+    "reception",
+    "ivory",
+    "minimal"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/ivory-gold-reception-lehenga.svg",
+   "galleryUrls": [
+    "/catalog/ivory-gold-reception-lehenga.svg",
+    "/catalog/ivory-gold-reception-lehenga-detail.svg"
+   ]
+  },
+  {
+   "category": "lehengas",
+   "name": "Mirror Work Navratri Chaniya Choli",
+   "slug": "mirror-work-navratri-chaniya-choli",
+   "sku": "NAV-LEH-004",
+   "description": "Twirl-ready chaniya choli with mirror work and colourful chevron panels for garba nights.",
+   "price": 6499,
+   "originalPrice": 7999,
+   "stockQuantity": 12,
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "color": "Multi",
+   "fabric": "Cotton with mirror work",
+   "tags": [
+    "navratri",
+    "garba",
+    "mirror-work"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/mirror-work-navratri-chaniya-choli.svg",
+   "galleryUrls": [
+    "/catalog/mirror-work-navratri-chaniya-choli.svg",
+    "/catalog/mirror-work-navratri-chaniya-choli-detail.svg"
+   ]
+  },
+  {
+   "category": "lehengas",
+   "name": "Emerald Silk Lehenga",
+   "slug": "emerald-silk-lehenga",
+   "sku": "NAV-LEH-003",
+   "description": "Emerald silk lehenga with gold woven bands, paired with a contrast magenta choli.",
+   "price": 18499,
+   "originalPrice": 22999,
+   "stockQuantity": 5,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Emerald",
+   "fabric": "Silk",
+   "tags": [
+    "festive",
+    "silk",
+    "reception"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/emerald-silk-lehenga.svg",
+   "galleryUrls": [
+    "/catalog/emerald-silk-lehenga.svg",
+    "/catalog/emerald-silk-lehenga-detail.svg"
+   ]
+  },
+  {
+   "category": "lehengas",
+   "name": "Pastel Peach Sequin Lehenga",
+   "slug": "pastel-peach-sequin-lehenga",
+   "sku": "NAV-LEH-002",
+   "description": "Soft peach georgette lehenga scattered with sequins - made for sangeet nights.",
+   "price": 15999,
+   "originalPrice": 19999,
+   "stockQuantity": 6,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Peach",
+   "fabric": "Georgette with sequins",
+   "tags": [
+    "sangeet",
+    "party",
+    "sequin",
+    "pastel"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/pastel-peach-sequin-lehenga.svg",
+   "galleryUrls": [
+    "/catalog/pastel-peach-sequin-lehenga.svg",
+    "/catalog/pastel-peach-sequin-lehenga-detail.svg"
+   ]
+  },
+  {
+   "category": "lehengas",
+   "name": "Bridal Lehenga - Crimson Zardozi",
+   "slug": "bridal-lehenga-crimson-zardozi",
+   "sku": "NAV-LEH-001",
+   "description": "Hand-embroidered crimson bridal lehenga with zardozi butis, a matching choli and a net dupatta with scalloped border.",
+   "price": 34999,
+   "originalPrice": 42999,
+   "stockQuantity": 3,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "color": "Crimson",
+   "fabric": "Raw silk with zardozi",
+   "tags": [
+    "bridal",
+    "wedding",
+    "zardozi",
+    "heavy"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/bridal-lehenga-crimson-zardozi.svg",
+   "galleryUrls": [
+    "/catalog/bridal-lehenga-crimson-zardozi.svg",
+    "/catalog/bridal-lehenga-crimson-zardozi-detail.svg"
+   ]
+  },
+  {
+   "category": "kurtis",
+   "name": "Lavender Embroidered Kurti",
+   "slug": "lavender-embroidered-kurti",
+   "sku": "NAV-KUR-007",
+   "description": "Lavender georgette kurti with thread-embroidered yoke and lined body.",
+   "price": 1599,
+   "originalPrice": 1999,
+   "stockQuantity": 20,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Lavender",
+   "fabric": "Georgette",
+   "tags": [
+    "embroidered",
+    "party",
+    "pastel"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/lavender-embroidered-kurti.svg",
+   "galleryUrls": [
+    "/catalog/lavender-embroidered-kurti.svg",
+    "/catalog/lavender-embroidered-kurti-detail.svg"
+   ]
+  },
+  {
+   "category": "kurtis",
+   "name": "Bottle Green Striped Kurti",
+   "slug": "bottle-green-striped-kurti",
+   "sku": "NAV-KUR-006",
+   "description": "Vertical woven stripes in bottle green with contrast piping at the neckline.",
+   "price": 1099,
+   "originalPrice": 1399,
+   "stockQuantity": 3,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Bottle Green",
+   "fabric": "Cotton",
+   "tags": [
+    "cotton",
+    "stripes",
+    "office"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/bottle-green-striped-kurti.svg",
+   "galleryUrls": [
+    "/catalog/bottle-green-striped-kurti.svg",
+    "/catalog/bottle-green-striped-kurti-detail.svg"
+   ]
+  },
+  {
+   "category": "kurtis",
+   "name": "Pastel Pink Short Kurti",
+   "slug": "pastel-pink-short-kurti",
+   "sku": "NAV-KUR-005",
+   "description": "A hip-length pastel pink kurti with tiny polka dots - pairs perfectly with jeans.",
+   "price": 899,
+   "originalPrice": 1199,
+   "stockQuantity": 40,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Pastel Pink",
+   "fabric": "Cotton",
+   "tags": [
+    "short-kurti",
+    "college",
+    "daily"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/pastel-pink-short-kurti.svg",
+   "galleryUrls": [
+    "/catalog/pastel-pink-short-kurti.svg",
+    "/catalog/pastel-pink-short-kurti-detail.svg"
+   ]
+  },
+  {
+   "category": "kurtis",
+   "name": "Wine Straight Kurta Set with Palazzo",
+   "slug": "wine-straight-kurta-set-with-palazzo",
+   "sku": "NAV-KUR-004",
+   "description": "Straight-cut wine kurta with gold foil print, matching palazzo and a chiffon dupatta.",
+   "price": 2499,
+   "originalPrice": 3199,
+   "stockQuantity": 12,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Wine",
+   "fabric": "Rayon blend",
+   "tags": [
+    "kurta-set",
+    "festive",
+    "coordinated"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/wine-straight-kurta-set-with-palazzo.svg",
+   "galleryUrls": [
+    "/catalog/wine-straight-kurta-set-with-palazzo.svg",
+    "/catalog/wine-straight-kurta-set-with-palazzo-detail.svg"
+   ]
+  },
+  {
+   "category": "kurtis",
+   "name": "Mustard Chikankari Kurti",
+   "slug": "mustard-chikankari-kurti",
+   "sku": "NAV-KUR-003",
+   "description": "Lucknowi chikankari embroidery on mustard cotton, with a keyhole neckline.",
+   "price": 1899,
+   "originalPrice": 2399,
+   "stockQuantity": 16,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Mustard",
+   "fabric": "Cotton with chikankari",
+   "tags": [
+    "chikankari",
+    "lucknowi",
+    "festive"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/mustard-chikankari-kurti.svg",
+   "galleryUrls": [
+    "/catalog/mustard-chikankari-kurti.svg",
+    "/catalog/mustard-chikankari-kurti-detail.svg"
+   ]
+  },
+  {
+   "category": "kurtis",
+   "name": "Indigo Block Print Kurti",
+   "slug": "indigo-block-print-kurti",
+   "sku": "NAV-KUR-002",
+   "description": "Hand block-printed indigo cotton kurti with leaf motifs. Soft, breathable and easy to style.",
+   "price": 1149,
+   "originalPrice": 1499,
+   "stockQuantity": 28,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Indigo",
+   "fabric": "Cotton",
+   "tags": [
+    "cotton",
+    "block-print",
+    "daily"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/indigo-block-print-kurti.svg",
+   "galleryUrls": [
+    "/catalog/indigo-block-print-kurti.svg",
+    "/catalog/indigo-block-print-kurti-detail.svg"
+   ]
+  },
+  {
+   "category": "kurtis",
+   "name": "Teal Floral A-Line Kurti",
+   "slug": "teal-floral-a-line-kurti",
+   "sku": "NAV-KUR-001",
+   "description": "An everyday A-line kurti in teal with ivory floral print, 3/4 sleeves and side slits.",
+   "price": 1299,
+   "originalPrice": 1699,
+   "stockQuantity": 35,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "color": "Teal",
+   "fabric": "Rayon",
+   "tags": [
+    "daily",
+    "floral",
+    "a-line"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/teal-floral-a-line-kurti.svg",
+   "galleryUrls": [
+    "/catalog/teal-floral-a-line-kurti.svg",
+    "/catalog/teal-floral-a-line-kurti-detail.svg"
+   ]
+  },
+  {
+   "category": "sarees",
+   "name": "Linen Saree - Ivory Stripe",
+   "slug": "linen-saree-ivory-stripe",
+   "sku": "NAV-SAR-007",
+   "description": "Crisp ivory linen with fine woven stripes and a silver-grey border. Minimal, elegant, office-ready.",
+   "price": 2299,
+   "originalPrice": 2799,
+   "stockQuantity": 18,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Ivory",
+   "fabric": "Linen cotton",
+   "tags": [
+    "linen",
+    "office",
+    "minimal"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/linen-saree-ivory-stripe.svg",
+   "galleryUrls": [
+    "/catalog/linen-saree-ivory-stripe.svg",
+    "/catalog/linen-saree-ivory-stripe-detail.svg"
+   ]
+  },
+  {
+   "category": "sarees",
+   "name": "Bandhani Georgette Saree - Red",
+   "slug": "bandhani-georgette-saree-red",
+   "sku": "NAV-SAR-006",
+   "description": "Traditional bandhani tie-dye dots on fluid georgette in a festive red with a gota border.",
+   "price": 2599,
+   "originalPrice": 3199,
+   "stockQuantity": 4,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Red",
+   "fabric": "Georgette",
+   "tags": [
+    "bandhani",
+    "festive",
+    "gujarati"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/bandhani-georgette-saree-red.svg",
+   "galleryUrls": [
+    "/catalog/bandhani-georgette-saree-red.svg",
+    "/catalog/bandhani-georgette-saree-red-detail.svg"
+   ]
+  },
+  {
+   "category": "sarees",
+   "name": "Organza Saree - Mint Floral",
+   "slug": "organza-saree-mint-floral",
+   "sku": "NAV-SAR-005",
+   "description": "Sheer mint organza with hand-painted florals and a scalloped edge, finished with a satin blouse piece.",
+   "price": 3499,
+   "originalPrice": 4299,
+   "stockQuantity": 14,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Mint Green",
+   "fabric": "Organza",
+   "tags": [
+    "organza",
+    "party",
+    "pastel"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/organza-saree-mint-floral.svg",
+   "galleryUrls": [
+    "/catalog/organza-saree-mint-floral.svg",
+    "/catalog/organza-saree-mint-floral-detail.svg"
+   ]
+  },
+  {
+   "category": "sarees",
+   "name": "Chettinad Cotton Saree - Mustard Checks",
+   "slug": "chettinad-cotton-saree-mustard-checks",
+   "sku": "NAV-SAR-004",
+   "description": "Breathable Chettinad cotton in bold mustard checks with a contrast maroon border. Perfect for long workdays.",
+   "price": 1899,
+   "originalPrice": 2299,
+   "stockQuantity": 30,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Mustard",
+   "fabric": "Handloom cotton",
+   "tags": [
+    "cotton",
+    "office",
+    "handloom",
+    "daily"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/chettinad-cotton-saree-mustard-checks.svg",
+   "galleryUrls": [
+    "/catalog/chettinad-cotton-saree-mustard-checks.svg",
+    "/catalog/chettinad-cotton-saree-mustard-checks-detail.svg"
+   ]
+  },
+  {
+   "category": "sarees",
+   "name": "Chiffon Saree - Blush Pink Floral",
+   "slug": "chiffon-saree-blush-pink-floral",
+   "sku": "NAV-SAR-003",
+   "description": "Feather-light chiffon with a soft floral print and a delicate sequin border. Easy to drape for day events.",
+   "price": 2799,
+   "originalPrice": 3499,
+   "stockQuantity": 22,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Blush Pink",
+   "fabric": "Georgette chiffon",
+   "tags": [
+    "party",
+    "lightweight",
+    "floral"
+   ],
+   "featured": false,
+   "imageUrl": "/catalog/chiffon-saree-blush-pink-floral.svg",
+   "galleryUrls": [
+    "/catalog/chiffon-saree-blush-pink-floral.svg",
+    "/catalog/chiffon-saree-blush-pink-floral-detail.svg"
+   ]
+  },
+  {
+   "category": "sarees",
+   "name": "Banarasi Silk Saree - Royal Blue",
+   "slug": "banarasi-silk-saree-royal-blue",
+   "sku": "NAV-SAR-002",
+   "description": "Classic Banarasi brocade in royal blue with intricate zari jaal and a heavy pallu.",
+   "price": 9899,
+   "originalPrice": 12999,
+   "stockQuantity": 10,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Royal Blue",
+   "fabric": "Banarasi silk",
+   "tags": [
+    "silk",
+    "festive",
+    "banarasi"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/banarasi-silk-saree-royal-blue.svg",
+   "galleryUrls": [
+    "/catalog/banarasi-silk-saree-royal-blue.svg",
+    "/catalog/banarasi-silk-saree-royal-blue-detail.svg"
+   ]
+  },
+  {
+   "category": "sarees",
+   "name": "Kanjivaram Silk Saree - Maroon Gold",
+   "slug": "kanjivaram-silk-saree-maroon-gold",
+   "sku": "NAV-SAR-001",
+   "description": "A rich maroon Kanjivaram woven with gold zari butas and a contrast temple border. Comes with an unstitched blouse piece.",
+   "price": 12499,
+   "originalPrice": 15999,
+   "stockQuantity": 8,
+   "sizes": [
+    "Free Size"
+   ],
+   "color": "Maroon",
+   "fabric": "Pure Kanjivaram silk",
+   "tags": [
+    "silk",
+    "wedding",
+    "festive",
+    "handloom"
+   ],
+   "featured": true,
+   "imageUrl": "/catalog/kanjivaram-silk-saree-maroon-gold.svg",
+   "galleryUrls": [
+    "/catalog/kanjivaram-silk-saree-maroon-gold.svg",
+    "/catalog/kanjivaram-silk-saree-maroon-gold-detail.svg"
+   ]
+  }
+ ]
+}

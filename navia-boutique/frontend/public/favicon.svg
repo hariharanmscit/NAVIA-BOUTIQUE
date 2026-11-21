@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="nv-plum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a2149"/><stop offset="1" stop-color="#3d0f27"/>
+    </linearGradient>
+    <linearGradient id="nv-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e3a6"/><stop offset=".45" stop-color="#c9a24a"/><stop offset=".75" stop-color="#9c7a2c"/><stop offset="1" stop-color="#e9cf86"/>
+    </linearGradient>
+  </defs>
+  <!-- arch -->
+  <path d="M6 136 V60 A54 54 0 0 1 114 60 V136 Z" fill="url(#nv-plum)"/>
+  <path d="M14 128 V61 A46 46 0 0 1 106 61 V128 Z" fill="none" stroke="url(#nv-gold)" stroke-width="1.6"/>
+  <!-- sprig -->
+  <path d="M60 30 V18" stroke="url(#nv-gold)" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M60 22 C52 20 48 14 49 8 C55 9 60 14 60 22Z" fill="url(#nv-gold)"/>
+  <path d="M60 22 C68 20 72 14 71 8 C65 9 60 14 60 22Z" fill="url(#nv-gold)"/>
+  <circle cx="60" cy="33" r="2.2" fill="url(#nv-gold)"/>
+  <!-- serif N monogram -->
+  <g fill="url(#nv-gold)">
+    <path d="M36 52 H48 L80 100 V58 Q80 54 75 54 H73 V52 H91 V54 H89 Q84 54 84 58 V112 H80 L44 58 V106 Q44 110 49 110 H51 V112 H33 V110 H35 Q40 110 40 106 V58 Q40 54 36 54Z"/>
+  </g>
+  <path d="M30 122 H90" stroke="url(#nv-gold)" stroke-width="1.2"/>
+  <circle cx="60" cy="122" r="2.4" fill="url(#nv-gold)"/>
+</svg>
